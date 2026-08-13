@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.6](https://github.com/momentohq/drupal-cache/compare/v0.5.5...v0.5.6) (2026-08-13)
+
+
+### Bug Fixes
+
+* drop PHP 7.4 from the test matrix ([#38](https://github.com/momentohq/drupal-cache/issues/38)) ([bf3fdc2](https://github.com/momentohq/drupal-cache/commit/bf3fdc2f0383a5181131e83af5f27b42fa1afc9d))
+
+
+### Miscellaneous
+
+* retire the machine-user release token ([#37](https://github.com/momentohq/drupal-cache/issues/37)) ([6b75313](https://github.com/momentohq/drupal-cache/commit/6b7531303115705630075a027fe0beb6c3793264))
+* update license file ([#35](https://github.com/momentohq/drupal-cache/issues/35)) ([0546564](https://github.com/momentohq/drupal-cache/commit/0546564f24c95de27d4d6e089c9ba94b2defaeb9))
+
 ## [0.5.5](https://github.com/momentohq/drupal-cache/compare/v0.5.4...v0.5.5) (2024-03-26)
 
 
