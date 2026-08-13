@@ -92,11 +92,13 @@ jobs:
           composer config repositories.0 path $GITHUB_WORKSPACE
           composer require $MODULE_REPO --ignore-platform-req=php+
 
-        # PHP 8+ requires newer phpunit, use core's composer script
-        # to upgrade it.
+        # PHP 8+ requires newer phpunit. Core's drupal-phpunit-upgrade script uses
+        # --with-dependencies, which cannot move phpunit off the version core's
+        # lock file pins, so composer bails with "requirements could not be
+        # resolved" and tells you to pass -W. Run the update directly instead.
       - name: Upgrade phpunit
         working-directory: ${{ env.DRUPAL_ROOT }}
-        run: composer run-script drupal-phpunit-upgrade
+        run: composer update phpunit/phpunit --with-all-dependencies --no-progress
 
         # We use drush's build-in webserver to run tests. Make sure
         # Drush is installed.
