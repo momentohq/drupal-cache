@@ -19,11 +19,9 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        php-version: ['7.4', '8.0', '8.1', '8.2']
+        php-version: ['8.0', '8.1', '8.2']
         drupal-version: ['9.4.x', '10.1.x']
         exclude:
-          - php-version: '7.4'
-            drupal-version: '10.1.x'
           - php-version: '8.0'
             drupal-version: '10.1.x'
           - php-version: '8.2'
